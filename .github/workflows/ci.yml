@@ -20,7 +20,9 @@ jobs:
       image: ${{ steps.image.outputs.ref }}
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: ci/IMAGE }
+        with: {
+            sparse-checkout: ci/IMAGE
+        }
       - id: image
         run: echo "ref=$(cat ci/IMAGE)" >> "$GITHUB_OUTPUT"
 
