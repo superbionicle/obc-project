@@ -43,3 +43,12 @@ Temporary Items
 # C++ files
 *.o
 *.out
+
+# CMake files
+cmake-build-debug/
+build/
+.idea/
+
+# Others
+.vscode/
+.cache/
