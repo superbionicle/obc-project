@@ -19,7 +19,7 @@ jobs:
     outputs:
       image: ${{ steps.image.outputs.ref }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {
             sparse-checkout: ci/IMAGE
         }
@@ -34,5 +34,5 @@ jobs:
       image: ${{ needs.setup.outputs.image }}
       options: --user root
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: cmake --workflow --preset ci
